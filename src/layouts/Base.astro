@@ -84,6 +84,15 @@ const personSchema = {
         />
       )
     }
+
+    {/* Counterscale, self-hosted — is:inline keeps the id and data attribute
+        verbatim, which is how the tracker finds its own tag */}
+    <script
+      is:inline
+      defer
+      id="counterscale-script"
+      data-site-id="portfolio"
+      src="https://stats.mohsenserajian.ir/tracker.js"></script>
   </head>
 
   <body>

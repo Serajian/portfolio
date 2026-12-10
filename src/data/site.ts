@@ -137,6 +137,12 @@ export const site = {
      * per-letter spans would break the joining forms.
      */
     nameFa: 'محسن سراجیان',
+    /* The first screen used to say a name and a job title and nothing else.
+       This is the one line that says what the job actually is, and the
+       button is the first thing on the page you can act on. */
+    sub: 'I build the backend for products with millions of people on the other end — Go services, event-driven systems, and traffic that arrives all at once.',
+    /** the secondary button next to it is `about.cv`, so there is one CV label */
+    cta: { label: 'Get in touch', href: '#contact' },
     /** cycled by the typewriter inside fmt.Println() */
     roles: [
       "I'm a backend developer",
@@ -443,6 +449,8 @@ export const site = {
        that needs a third party to work is worse than an address that always
        does. */
     lead: 'Email or Telegram is the fastest way to reach me.',
+    /* the page used to end on a list of addresses — this is the ask */
+    cta: { label: 'Email me', href: 'mailto:serajian.mohsen@gmail.com' },
   },
 
   /* ─────────── sidebar socials + footer ─────────── */
