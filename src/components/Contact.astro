@@ -14,6 +14,8 @@ const isExternal = (href: string | null) => !!href?.startsWith('http');
 
   <p class="contact-lead rv">{contact.lead}</p>
 
+  <a class="btn primary contact-cta rv" href={contact.cta.href}><span>{contact.cta.label}</span></a>
+
   <div class="cinfo rv">
     {
       contact.links.map((link) => (

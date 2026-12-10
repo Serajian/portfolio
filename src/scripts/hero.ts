@@ -85,7 +85,9 @@ export function revealHero(): void {
     window.setTimeout(() => fa.classList.add('gone'), 4000);
   }
 
-  $$<HTMLElement>('.hero .prompt,.hero .typer,.hero .scroll-cue').forEach((el, i) => {
+  $$<HTMLElement>(
+    '.hero .prompt,.hero .typer,.hero .hero-sub,.hero .hero-cta,.hero .scroll-cue',
+  ).forEach((el, i) => {
     el.style.opacity = '0';
     el.animate(
       [

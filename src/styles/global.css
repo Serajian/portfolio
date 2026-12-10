@@ -157,7 +157,10 @@ body.no-gl #gl {
   inset: 0;
   z-index: 56;
   pointer-events: none;
-  background: radial-gradient(125% 92% at 50% 0%, transparent 42%, rgb(0 0 0 / 0.7) 100%);
+  /* Centred at the top and 70% black at the edge, this buried whatever sat
+     in the lower third of a screen — buttons, the portrait caption, the
+     bottom of every card. Softer, and focused nearer the middle. */
+  background: radial-gradient(135% 105% at 50% 28%, transparent 55%, rgb(0 0 0 / 0.42) 100%);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -877,6 +880,20 @@ h1 .ln.g::after {
   margin-bottom: 8px;
   height: 1.6em;
 }
+/* the one sentence that says what the job is, before anyone scrolls */
+.hero-sub {
+  max-width: 52ch;
+  margin: 22px 0 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
 .typer .fn {
   color: #7aa2f7;
 }
@@ -955,7 +972,7 @@ h1 .ln.g::after {
   overflow: hidden;
   display: inline-block;
   will-change: transform;
-  transition: color 0.2s, border-color 0.3s, box-shadow 0.35s;
+  transition: color 0.2s, border-color 0.3s, box-shadow 0.35s, transform 0.3s;
 }
 .btn span {
   position: relative;
@@ -979,10 +996,21 @@ h1 .ln.g::after {
 .btn:hover::before {
   transform: none;
 }
-.btn.solid {
-  background: transparent;
-  border-color: hsl(var(--hue) 80% 60% / 0.4);
-  color: var(--accent);
+/* The page's one filled action: the same gradient the others reveal on
+   hover, already showing. Only ever one of these in view at a time. */
+.btn.primary {
+  background: linear-gradient(100deg, var(--accent), var(--accent2));
+  color: #05080d;
+  font-weight: 500;
+  border-color: transparent;
+}
+/* it is already filled — the sliding fill the others use has nothing to do */
+.btn.primary::before {
+  content: none;
+}
+.btn.primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 44px -12px var(--glow);
 }
 
 .scroll-cue {
@@ -1175,11 +1203,12 @@ h1 .ln.g::after {
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--accent);
-  background: hsl(var(--hue) 80% 50% / 0.12);
+  /* near-opaque: a 12% tint vanished wherever the photo went light */
+  background: rgb(5 7 12 / 0.78);
   border: 1px solid hsl(var(--hue) 80% 60% / 0.3);
   border-radius: 20px;
   padding: 5px 12px;
-  backdrop-filter: blur(6px);
+  backdrop-filter: blur(10px);
 }
 .portrait:hover img {
   filter: grayscale(0.2) contrast(1.12) brightness(1.05)
@@ -1542,7 +1571,11 @@ h1 .ln.g::after {
 .contact-lead {
   color: var(--muted);
   max-width: 58ch;
-  margin-bottom: 46px;
+  margin-bottom: 26px;
+}
+.contact-cta {
+  display: inline-block;
+  margin-bottom: 52px;
 }
 
 /* With the form gone the addresses are the whole section, so they run full
@@ -1706,11 +1739,14 @@ h1 .ln.g::after {
   .live a .glyph {
     margin-top: 6px;
   }
-  /* the address drops under the text rather than squeezing the row */
+  /* the address drops under the text rather than squeezing the row.
+     indent with padding, not margin: a 100% basis plus a left margin is
+     wider than the row and drags the whole page sideways. */
   .live a .host {
     order: 3;
     flex-basis: 100%;
-    margin: 10px 0 0 38px;
+    margin: 10px 0 0;
+    padding-left: 38px;
   }
 }
 footer {
