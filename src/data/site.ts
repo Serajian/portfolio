@@ -342,9 +342,9 @@ export const site = {
         href: 'https://www.aparatsport.ir/',
       },
       {
-        code: '003 / CAST',
-        title: 'Apollo Cast',
-        body: 'A real-time service that turns a phone into a remote and a TV into a screen. WebSocket transport with device pairing and state sync, where anything past a few hundred milliseconds is felt rather than measured.',
+        code: '003 / FILIMOCAST',
+        title: 'FilimoCast',
+        body: 'Casting for Filimo: the phone browses and drives, the TV only plays. Two Android apps over a shared protocol module in plain Kotlin, so the two sides cannot drift apart, and a real-time transport with device pairing and state sync — where anything past a few hundred milliseconds is felt rather than measured.',
         href: null,
       },
       {
