@@ -377,6 +377,12 @@ export const site = {
         body: 'An asynchronous notification service. One gRPC call is acknowledged immediately, then delivered out of band across eight channels, at least once, with per-channel retry. Intake and delivery scale apart, so a dead provider never blocks a new request.',
         href: 'https://github.com/Serajian/srosha',
       },
+      {
+        code: '009 / KHANA',
+        title: 'Khana',
+        body: 'A desktop app for reading code — my own, open source, in Rust. An agent writes faster than a terminal can show it, so Khana watches the folder and opens each file as it changes. Native rather than a browser in a window: 22 MB installed and 75 MB of memory at rest, because the RAM belongs to the work.',
+        href: 'https://serajian.github.io/khana/',
+      },
     ] satisfies Project[],
     /** the dashed card that closes the row — {years} is filled from CAREER_START */
     outro: {
