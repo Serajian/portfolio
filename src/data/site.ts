@@ -342,8 +342,8 @@ export const site = {
         href: 'https://www.aparatsport.ir/',
       },
       {
-        code: '003 / FILIMOCAST',
-        title: 'FilimoCast',
+        code: '003 / FILIMOTV',
+        title: 'FilimoTV',
         body: 'Casting for Filimo: the phone browses and drives, the TV only plays. Two Android apps over a shared protocol module in plain Kotlin, so the two sides cannot drift apart, joined by a real-time WebSocket link with device pairing and state sync.',
         href: null,
       },
