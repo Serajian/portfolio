@@ -383,6 +383,12 @@ export const site = {
         body: 'A desktop app for reading code — my own, open source, in Rust. An agent writes faster than a terminal can show it, so Khana watches the folder and opens each file as it changes. Native rather than a browser in a window: 22 MB installed and 75 MB of memory at rest, because the RAM belongs to the work.',
         href: 'https://serajian.github.io/khana/',
       },
+      {
+        code: '010 / PASOORCHI',
+        title: 'Srosha Studio',
+        body: 'My game studio: the Iranian games we grew up with, rebuilt for the phone. First up is Pasoorchi, four-player online card games — Shelem first, then Hokm and Bidel. Play whoever is online, a private table by code or link, or friends in the same room. Coming soon to Cafe Bazaar.',
+        href: 'https://srosha.ir/',
+      },
     ] satisfies Project[],
     /** the dashed card that closes the row — {years} is filled from CAREER_START */
     outro: {
