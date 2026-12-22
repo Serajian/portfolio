@@ -28,7 +28,8 @@ export function initScroll(): void {
 
   links = $$<HTMLAnchorElement>('nav a');
   sections = links.map((a) => (a.dataset.s ? document.getElementById(a.dataset.s) : null));
-  parallaxHeads = $$<HTMLElement>('.px');
+  // not the projects heading: a note sits right under it, and the drift covers it
+  parallaxHeads = $$<HTMLElement>('.sec .px');
   readout = $('#pv');
 
   hSection = $('#projects');

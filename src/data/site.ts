@@ -344,7 +344,7 @@ export const site = {
       {
         code: '003 / FILIMOCAST',
         title: 'FilimoCast',
-        body: 'Casting for Filimo: the phone browses and drives, the TV only plays. Two Android apps over a shared protocol module in plain Kotlin, so the two sides cannot drift apart, and a real-time transport with device pairing and state sync — where anything past a few hundred milliseconds is felt rather than measured.',
+        body: 'Casting for Filimo: the phone browses and drives, the TV only plays. Two Android apps over a shared protocol module in plain Kotlin, so the two sides cannot drift apart, joined by a real-time WebSocket link with device pairing and state sync.',
         href: null,
       },
       {
@@ -380,7 +380,7 @@ export const site = {
       {
         code: '009 / KHANA',
         title: 'Khana',
-        body: 'A desktop app for reading code — my own, open source, in Rust. An agent writes faster than a terminal can show it, so Khana watches the folder and opens each file as it changes. Native rather than a browser in a window: 22 MB installed and 75 MB of memory at rest, because the RAM belongs to the work.',
+        body: 'A desktop app for reading code — my own, open source, in Rust. An agent writes faster than a terminal can show, so Khana opens each file as it changes. Native, with no browser inside: 22 MB installed and about 75 MB of memory at rest.',
         href: 'https://serajian.github.io/khana/',
       },
       {
