@@ -373,21 +373,15 @@ export const site = {
       },
       {
         code: '008 / SROSHA',
-        title: 'Srosha',
-        body: 'An asynchronous notification service. One gRPC call is acknowledged immediately, then delivered out of band across eight channels, at least once, with per-channel retry. Intake and delivery scale apart, so a dead provider never blocks a new request.',
-        href: 'https://github.com/Serajian/srosha',
+        title: 'Srosha Studio',
+        body: 'My game studio: the Iranian games we grew up with, rebuilt for the phone. First up is Pasoorchi, four-player online card games — Shelem first, then Hokm and Bidel. Play whoever is online, a private table by code or link, or friends in the same room. Coming soon to Cafe Bazaar.',
+        href: 'https://srosha.ir/',
       },
       {
         code: '009 / KHANA',
         title: 'Khana',
         body: 'A desktop app for reading code — my own, open source, in Rust. An agent writes faster than a terminal can show, so Khana opens each file as it changes. Native, with no browser inside: 22 MB installed and about 75 MB of memory at rest.',
         href: 'https://serajian.github.io/khana/',
-      },
-      {
-        code: '010 / PASOORCHI',
-        title: 'Srosha Studio',
-        body: 'My game studio: the Iranian games we grew up with, rebuilt for the phone. First up is Pasoorchi, four-player online card games — Shelem first, then Hokm and Bidel. Play whoever is online, a private table by code or link, or friends in the same room. Coming soon to Cafe Bazaar.',
-        href: 'https://srosha.ir/',
       },
     ] satisfies Project[],
     /** the dashed card that closes the row — {years} is filled from CAREER_START */
