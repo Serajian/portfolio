@@ -1544,7 +1544,7 @@ h1 .ln.g::after {
 .hnote {
   color: var(--muted);
   max-width: 62ch;
-  margin-top: -22px;
+  margin-top: -10px;
   font-size: 0.95rem;
 }
 /* work without a public URL: same card, no hover promise of a destination */
